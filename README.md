@@ -1,5 +1,8 @@
 # aihappey-mcp
 
+> [!NOTE]
+> This project is in maintenance mode. More control, less friction at [Streaik](https://github.com/Streaik/streaik-mcp-servers).
+
 Open-source **MCP backend** that hosts and routes a large catalog of AI and business integrations as Model Context Protocol servers.
 
 ---
